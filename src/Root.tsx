@@ -7,6 +7,8 @@ import {
 } from "remotion";
 import { WiloStudio, type WiloStudioProps } from "./Composition";
 
+import { PrecioDelArroz, precioFrames } from "./episodios/PrecioDelArroz";
+
 const narrationRevision = "cf82947558619c55";
 
 const loadNarration: CalculateMetadataFunction<WiloStudioProps> = async ({
@@ -34,14 +36,24 @@ const loadNarration: CalculateMetadataFunction<WiloStudioProps> = async ({
 };
 
 export const RemotionRoot = () => (
-  <Composition
-    id="WiloStudio"
-    component={WiloStudio}
-    width={1080}
-    height={1920}
-    fps={30}
-    durationInFrames={2214}
-    defaultProps={{ vtt: "" }}
-    calculateMetadata={loadNarration}
-  />
+  <>
+    <Composition
+      id="WiloStudio"
+      component={WiloStudio}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={2214}
+      defaultProps={{ vtt: "" }}
+      calculateMetadata={loadNarration}
+    />
+    <Composition
+      id="PrecioDelArroz"
+      component={PrecioDelArroz}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={precioFrames}
+    />
+  </>
 );

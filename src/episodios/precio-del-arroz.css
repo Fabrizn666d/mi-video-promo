@@ -1,0 +1,297 @@
+.rice-film {
+  font-family: FlexoRegular, sans-serif;
+  color: #20251c;
+  background: #111710;
+  overflow: hidden;
+}
+.rice-film * {
+  box-sizing: border-box;
+}
+.rice-film h1,
+.rice-film h2,
+.rice-film b,
+.rice-kicker,
+.rice-tag,
+.rice-cta {
+  font-family: FlexoBold, sans-serif;
+}
+.rice-paper {
+  background: radial-gradient(
+    ellipse at 75% 45%,
+    #fffef6 0%,
+    #f3f0de 65%,
+    #e2dfce 100%
+  );
+  overflow: hidden;
+}
+.rice-night {
+  color: #fffaf0;
+  background: radial-gradient(
+    ellipse at 80% 22%,
+    #34412a 0%,
+    #172219 36%,
+    #0b110e 80%
+  );
+  overflow: hidden;
+}
+.rice-kicker {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  position: absolute;
+  top: 127px;
+  left: 84px;
+  font-size: 31px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.rice-kicker i {
+  width: 43px;
+  height: 8px;
+  background: #c6422b;
+}
+.rice-night .rice-kicker i {
+  background: #f5b800;
+}
+.rice-title,
+.rice-heading,
+.rice-chat-title,
+.rice-question {
+  position: absolute;
+  left: 80px;
+  right: 75px;
+  margin: 0;
+  line-height: 0.97;
+  letter-spacing: -0.057em;
+}
+.rice-title {
+  top: 253px;
+  font-size: 130px;
+}
+.rice-halo {
+  position: absolute;
+  left: 92px;
+  top: 660px;
+  width: 870px;
+  height: 540px;
+  border-radius: 50%;
+  background: #dee3ad;
+  transform: rotate(-14deg);
+}
+.rice-pack {
+  position: absolute;
+  width: auto;
+  filter: drop-shadow(15px 22px 12px #33301b44);
+}
+.rice-tag {
+  position: absolute;
+  top: 1165px;
+  left: 390px;
+  background: #ce402a;
+  color: white;
+  padding: 20px 45px 30px;
+  line-height: 0.95;
+  font-size: 98px;
+  box-shadow: 5px 8px 0 #702915;
+}
+.rice-tag small,
+.rice-receipt small {
+  display: block;
+  font-size: 31px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+.rice-note {
+  position: absolute;
+  top: 1456px;
+  left: 87px;
+  font-size: 44px;
+}
+.rice-clock {
+  position: absolute;
+  top: 222px;
+  left: 80px;
+  font: 86px FlexoRegular;
+  color: #b4c3a4;
+  letter-spacing: -5px;
+}
+.rice-clock span {
+  color: #f5b800;
+}
+.rice-chat-title {
+  top: 370px;
+  font-size: 112px;
+}
+.rice-thread {
+  position: absolute;
+  top: 752px;
+  left: 92px;
+  right: 92px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: flex-start;
+}
+.rice-bubble {
+  font-size: 54px;
+  padding: 35px 42px;
+  border-radius: 40px;
+  line-height: 1.11;
+  max-width: 780px;
+}
+.rice-bubble.mine {
+  align-self: flex-end;
+  background: #d6ebad;
+  color: #132717;
+  border-bottom-right-radius: 6px;
+}
+.rice-bubble.theirs {
+  background: #36443a;
+  color: white;
+  border-bottom-left-radius: 6px;
+}
+.rice-phone {
+  position: absolute;
+  top: 490px;
+  left: 232px;
+}
+.rice-heading {
+  top: 267px;
+  font-size: 100px;
+}
+.rice-window {
+  position: absolute;
+  top: 450px;
+  width: 710px;
+  height: 1085px;
+  left: 185px;
+  overflow: hidden;
+  background: white;
+  border: 3px solid #d7d8ca;
+  border-radius: 38px;
+  box-shadow: 0 25px 45px #33341b20;
+}
+.rice-touch {
+  position: absolute;
+  width: 82px;
+  height: 82px;
+  border: 7px solid #ebae09;
+  border-radius: 50%;
+  background: #f5b80044;
+}
+.rice-order {
+  position: absolute;
+  top: 500px;
+  width: 788px;
+  height: 990px;
+  left: 146px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 30px 50px #30311a22;
+}
+.rice-receipt {
+  position: absolute;
+  top: 475px;
+  left: 104px;
+  width: 850px;
+  padding: 75px 65px 105px;
+  background: #f7f1dd;
+  color: #1c241d;
+  box-shadow: 0 30px 50px #0006;
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 98%,
+    97% 100%,
+    94% 98%,
+    91% 100%,
+    88% 98%,
+    85% 100%,
+    82% 98%,
+    79% 100%,
+    76% 98%,
+    73% 100%,
+    70% 98%,
+    67% 100%,
+    64% 98%,
+    61% 100%,
+    58% 98%,
+    55% 100%,
+    52% 98%,
+    49% 100%,
+    46% 98%,
+    43% 100%,
+    40% 98%,
+    37% 100%,
+    34% 98%,
+    31% 100%,
+    28% 98%,
+    25% 100%,
+    22% 98%,
+    19% 100%,
+    16% 98%,
+    13% 100%,
+    10% 98%,
+    7% 100%,
+    4% 98%,
+    0 100%
+  );
+}
+.rice-receipt h2 {
+  font-size: 77px;
+  line-height: 1.05;
+  margin: 35px 0;
+}
+.rice-receipt hr {
+  border: 0;
+  border-top: 4px dashed #9a9d84;
+  margin: 36px 0;
+}
+.rice-receipt div {
+  display: flex;
+  justify-content: space-between;
+  font-size: 53px;
+  line-height: 1.7;
+}
+.rice-receipt p {
+  font-size: 49px;
+  color: #3f6538;
+  line-height: 1.1;
+  margin: 0;
+}
+.rice-sign {
+  position: absolute;
+  left: 78px;
+  top: 265px;
+  width: 315px;
+  height: auto;
+}
+.rice-question {
+  top: 615px;
+  font-size: 133px;
+}
+.rice-question em {
+  font-style: normal;
+  color: #f5b800;
+}
+.rice-cta {
+  position: absolute;
+  top: 1160px;
+  left: 82px;
+  background: #f5b800;
+  color: #13180e;
+  padding: 28px 38px;
+  font-size: 57px;
+}
+.rice-url {
+  position: absolute;
+  top: 1340px;
+  left: 83px;
+  font-size: 40px;
+  color: #c2cab8;
+}
+.rice-film .rice-captions {
+  bottom: 12%;
+  left: 7%;
+  right: 10%;
+}

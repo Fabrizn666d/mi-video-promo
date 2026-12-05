@@ -35,7 +35,8 @@
     "voz": "py -3 scripts/generar-voz.py",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "render:batch": "node scripts/render-batch.mjs"
   },
   "allowScripts": {
     "esbuild": false
