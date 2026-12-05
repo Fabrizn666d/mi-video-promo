@@ -6,8 +6,11 @@
  */
 
 import { Config } from "@remotion/cli/config";
+import { enableTailwind } from "@remotion/tailwind-v4";
 
 Config.setRspack(true);
+Config.setChromiumOpenGlRenderer("angle");
+Config.overrideBundlerConfig(enableTailwind);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
 Config.setDefaultPremountInSeconds(2);
